@@ -1,0 +1,17 @@
+
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Generated files
+outputs/
+
+# Private settings
+.env
+
+# VS Code settings
+.vscode/
